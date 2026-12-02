@@ -18,11 +18,11 @@
             "id": "70zju47jmlzn5gwxtawfioufk96hokvo",
             "name": "code_ouv",
             "type": "String",
-            "description": "Identifiant unique attribué à l’IA par le transporteur.",
+            "description": "Identifiant attribué à l’IA par le transporteur (non unique : des doublons sont possibles, notamment pour les stations de compression).",
             "constraints": {
                 "required": true,
                 "presenceRequired": true,
-                "unique": true
+                "unique": false
             }
         },
         {
