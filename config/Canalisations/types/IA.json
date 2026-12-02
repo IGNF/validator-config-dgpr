@@ -156,7 +156,7 @@
             "name": "WKT",
             "title": "Géométrie",
             "description": "Geométrie associée",
-            "type": "MultiPolygon",
+            "type": "Geometry",
             "constraints": {
                 "required": true,
                 "presenceRequired": true
