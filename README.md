@@ -31,6 +31,12 @@ Exemple d'utilisation en ligne de commande (CLI) :
 
 ---
 
+## Options de validation par défaut
+
+Le modèle `directive_inondation_2019` déclare dans la propriété `defaultOptions` de son `files.json` les seuils de complexité des géométries (`complexity-tolerance`, mêmes valeurs que gpu-site : `[[-1, 500, 500, 0.1, 50000], [200000, 1000, 1000, 10, 50000]]`). Le validateur ([validator-cli](https://github.com/IGNF/validator) ≥ 4.7.5) les applique quand l'option n'est pas donnée en ligne de commande, qui reste prioritaire. Ils déclarent aussi l'encodage `LATIN1` (`encoding`), le plugin `DGPR` (`plugins`), la tolérance et la simplification (`dgpr-tolerance` 10, `dgpr-simplify` 2) et la désactivation des contrôles d'inclusion et de topologie des graphes (`dgpr-skip-inclusion`, `dgpr-skip-graph-topology`), pris en compte par une version du validateur qui lit cette option, `--plugins` en ligne de commande le remplaçant. Un validateur plus ancien ignore `defaultOptions`.
+
+---
+
 ## Organisation du dépôt
 
 ```

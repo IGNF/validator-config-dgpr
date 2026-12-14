@@ -2,6 +2,15 @@
     "id": "48cbe0573f476664353c7bd681f5f2e6",
     "name": "directive_inondation_2019",
     "title": "Directive inondation 2019",
+    "defaultOptions": {
+        "complexity-tolerance": "[[-1, 500, 500, 0.1, 50000], [200000, 1000, 1000, 10, 50000]]",
+        "plugins": "DGPR",
+        "encoding": "LATIN1",
+        "dgpr-tolerance": "10",
+        "dgpr-simplify": "2",
+        "dgpr-skip-inclusion": "true",
+        "dgpr-skip-graph-topology": "true"
+    },
     "constraints": { },
     "files": [
         {
