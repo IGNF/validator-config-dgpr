@@ -7,9 +7,7 @@
         "plugins": "DGPR",
         "encoding": "LATIN1",
         "dgpr-tolerance": "10",
-        "dgpr-simplify": "2",
-        "dgpr-skip-inclusion": "true",
-        "dgpr-skip-graph-topology": "true"
+        "dgpr-simplify": "2"
     },
     "constraints": { },
     "files": [
